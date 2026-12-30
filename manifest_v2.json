@@ -1,0 +1,52 @@
+{
+  "item": {
+    "id": "979874177723",
+    "restype": "watchface",
+    "name": "跳脱",
+    "description": "时间，也可以跳脱一点。\n\n灵感来自 Swatch POP 模块化设计与 2016 年 POPINESS，将圆形原版的色彩、刻度和指针重新组织到胶囊屏。钴蓝、珊瑚橙、半哑珐琅、透明内压圈与切角薄片指针。\n\n- A 静态：经典走时，克制的层次与阴影。\n- B 液滴：走时中蓝环局部包覆对应圆点，再平滑回弹。\n- 息屏：四个珊瑚橙点、上下弧线、时分针与数字时间。\n\n适配小米手环 10 / 11（含 NFC 版），212 × 520，v1.4.2。购买后绑定对应爱发电账号，下载并安装。\n\n个人独立设计复刻，参考 Swatch POPINESS PNW103，非官方或联名作品。相关权利归属各权利人。",
+    "preview": [
+      "media/01 跳脱 · 主视觉.webp",
+      "media/02 跳脱 · POP 结构档案.webp",
+      "media/03 跳脱 · 原版与重绘.webp",
+      "media/04 跳脱 · 结构与排版.webp",
+      "media/05 跳脱 · 材质与细节.webp",
+      "media/06 跳脱 · 亮屏与息屏.webp",
+      "media/07 跳脱 · A与B样式.webp",
+      "media/08 跳脱 · 液滴动效.webp"
+    ],
+    "icon": "media/头像.webp",
+    "cover": "media/跳脱-3比2横版封面-10与11.webp",
+    "author": [
+      {
+        "name": "ymuye61",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.4.2",
+      "file_name": "downloads/跳脱-Band11-v1.4.2.bin",
+      "versionCode": 66562
+    },
+    "xmb10nfc": {
+      "version": "1.4.2",
+      "file_name": "downloads/跳脱-Band11-v1.4.2.bin",
+      "versionCode": 66562
+    },
+    "xmb11": {
+      "version": "1.4.2",
+      "file_name": "downloads/跳脱-Band11-v1.4.2.bin",
+      "versionCode": 66562
+    },
+    "xmb11nfc": {
+      "version": "1.4.2",
+      "file_name": "downloads/跳脱-Band11-v1.4.2.bin",
+      "versionCode": 66562
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
