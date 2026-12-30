@@ -23,7 +23,18 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "小红书设计介绍",
+      "url": "https://xhslink.com/o/7V9ErV2bIfk",
+      "icon": "figma-logo"
+    },
+    {
+      "title": "小红书主页",
+      "url": "https://xhslink.com/o/3qhzbbykTww",
+      "icon": "link"
+    }
+  ],
   "downloads": {
     "xmb10": {
       "version": "1.4.2",
